@@ -11,6 +11,6 @@ Please reference specific sections of the whitepaper when providing feedback and
 The goal is to strengthen the work through transparent, collaborative evaluation.
 
 Challenge the assumptions. Test the framework. Identify what does not work. Propose what could work better.
-Can a practically deployable, decentralized monetary network achieve authenticated authorization and distributed finality without relying on computational-hardness assumptions?
+
 
 Thank you for contributing to this research initiative.
